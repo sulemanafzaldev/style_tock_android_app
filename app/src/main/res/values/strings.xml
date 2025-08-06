@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">StyleTock</string>
+    <string name="large_text">
+        "A material metaphor is the unifying theory of a rationalized space and a system of motion."
+        "The material is grounded in tactile reality, inspired by the study of paper and ink, yet "
+        "technologically advanced and open to imagination and magic.\n"
+        "Surfaces and edges of the material provide visual cues that are grounded in reality. The "
+        "use of familiar tactile attributes helps users quickly understand affordances. Yet the "
+        "flexibility of the material creates new affordances that supercede those in the physical "
+        "world, without breaking the rules of physics.\n"
+        "The fundamentals of light, surface, and movement are key to conveying how objects move, "
+        "interact, and exist in space and in relation to each other. Realistic lighting shows "
+        "seams, divides space, and indicates moving parts.\n\n"
+    </string>
+    <string name="str_t_shirts">T-Shirts 👕</string>
+    <string name="str_watches">Watches ⌚</string>
+    <string name="str_home">🏠 Home</string>
+    <string name="str_faviourite">❤️ Favourites</string>">
+    <string name="str_profile">👤 Profile</string>
+    <string name="home">Home</string>
+    <string name="faviourite">Favourites</string>">
+    <string name="profile">Profile</string>
+
+
+        <string-array name="size_options">
+            <item>CHOOSE SIZE</item>
+            <item>6</item>
+            <item>7</item>
+            <item>8</item>
+            <item>9</item>
+            <item>10</item>
+        </string-array>
+
+
+</resources>

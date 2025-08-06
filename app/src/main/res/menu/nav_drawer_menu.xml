@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_apparel"
+            android:title="Apparel" />
+        <item
+            android:id="@+id/nav_beauty"
+            android:title="Beauty" />
+        <item
+            android:id="@+id/nav_accessories"
+            android:title="Accessories" />
+
+        <item
+            android:id="@+id/nav_lifestyle"
+            android:title="Lifestyle" />
+    </group>
+
+    <item android:title="TRENDING NOW">
+        <menu>
+            <item
+                android:id="@+id/nav_movie_moodboard"
+                android:title="MOVIE MOODBOARD" />
+            <item
+                android:id="@+id/nav_new_on_block"
+                android:title="NEW ON THE BLOCK" />
+            <item
+                android:id="@+id/nav_closet_steals"
+                android:title="CELER CLOSET STEALS" />
+        </menu>
+    </item>
+</menu>
